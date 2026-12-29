@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Page not found - Joshua Mumbere</title>
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#F3F1EA">
+  <link rel="icon" type="image/png" href="/assets/img/favicon.png">
+  <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+  <link rel="preload" href="/assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/css/styles.css">
+  <script>
+    (function () {
+      var root = document.documentElement;
+      root.classList.add('js');
+      try {
+        var saved = localStorage.getItem('theme');
+        var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+        root.dataset.theme = (saved === 'dark' || saved === 'light') ? saved : (prefersDark ? 'dark' : 'light');
+      } catch (error) {
+        root.dataset.theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      }
+    })();
+  </script>
+  <style>
+    .notfound-page {
+      display: flex;
+      flex-direction: column;
+      min-height: 100dvh;
+    }
+
+    .notfound-main {
+      display: flex;
+      flex: 1;
+      flex-direction: column;
+      justify-content: center;
+      padding-block: clamp(64px, 10vw, 136px);
+    }
+
+    .notfound-code {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 24px;
+      color: var(--ink-2);
+      font-family: var(--font-mono);
+      font-size: 13px;
+      font-weight: 500;
+      line-height: 1.5;
+    }
+
+    .notfound-code::before {
+      content: "";
+      flex: none;
+      width: 10px;
+      height: 10px;
+      border-radius: 3px;
+      background: var(--accent);
+    }
+
+    .notfound-title {
+      max-width: 13ch;
+      font-family: var(--font-display);
+      font-size: clamp(2.7rem, 7vw, 5.6rem);
+      font-weight: 800;
+      font-stretch: 92%;
+      letter-spacing: -0.055em;
+      line-height: 0.96;
+      text-wrap: balance;
+    }
+
+    .notfound-lede {
+      max-width: 46ch;
+      margin-top: clamp(20px, 2.4vw, 28px);
+      color: var(--ink-2);
+      font-size: clamp(1.05rem, 1.3vw, 1.2rem);
+      line-height: 1.6;
+      text-wrap: pretty;
+    }
+
+    .notfound-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: clamp(28px, 3.4vw, 40px);
+    }
+
+    .notfound-page .site-footer {
+      margin-top: auto;
+    }
+
+    @media (max-width: 520px) {
+      .notfound-actions .btn {
+        flex: 1 1 auto;
+      }
+    }
+  </style>
+</head>
+<body class="notfound-page">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header is-stuck">
+    <div class="shell header-inner">
+      <a class="brand" href="/" aria-label="Joshua Mumbere, home">
+        <span class="brand-mark" aria-hidden="true">JM</span>
+        <span class="brand-name">Joshua Mumbere</span>
+      </a>
+      <span aria-hidden="true"></span>
+      <div class="header-actions">
+        <a class="btn btn-primary btn-small header-cta" href="mailto:joshuamumbere71@gmail.com">
+          Email me
+          <svg class="icon icon-shift" aria-hidden="true" focusable="false"><use href="/assets/icons.svg#i-arrow-up-right"></use></svg>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="shell notfound-main" id="main">
+    <p class="notfound-code">Error 404</p>
+    <h1 class="notfound-title">This page isn't in the stack.</h1>
+    <p class="notfound-lede">The address may be mistyped, or the page moved. Head back to the work, or send me a note and I'll point you the right way.</p>
+    <div class="notfound-actions">
+      <a class="btn btn-primary btn-large" href="/">
+        Back to home
+        <svg class="icon icon-shift" aria-hidden="true" focusable="false"><use href="/assets/icons.svg#i-arrow-up-right"></use></svg>
+      </a>
+      <a class="btn btn-ghost btn-large" href="mailto:joshuamumbere71@gmail.com">
+        Email me
+        <svg class="icon icon-shift" aria-hidden="true" focusable="false"><use href="/assets/icons.svg#i-arrow-up-right"></use></svg>
+      </a>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <p>© 2026 Joshua Mumbere. Hand-built with HTML, CSS, and JavaScript.</p>
+      <a class="footer-top" href="/">
+        joshuamumbere.me
+        <svg class="icon" aria-hidden="true" focusable="false"><use href="/assets/icons.svg#i-arrow-up-right"></use></svg>
+      </a>
+    </div>
+  </footer>
+</body>
+</html>
