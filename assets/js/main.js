@@ -247,25 +247,6 @@
   }
 
   /* ------------------------------------------------------------------------
-     Warm up hidden work previews once the page has settled so switching
-     tabs never shows an empty frame.
-     ------------------------------------------------------------------------ */
-
-  const preloadWorkImages = () => {
-    document.querySelectorAll('.work-panel[hidden] img').forEach((img) => {
-      if (!img.getAttribute('src')) return;
-      const preload = new Image();
-      preload.src = img.getAttribute('src');
-    });
-  };
-
-  if (document.readyState === 'complete') {
-    window.setTimeout(preloadWorkImages, 500);
-  } else {
-    window.addEventListener('load', () => window.setTimeout(preloadWorkImages, 500), { once: true });
-  }
-
-  /* ------------------------------------------------------------------------
      Copy email address
      ------------------------------------------------------------------------ */
 

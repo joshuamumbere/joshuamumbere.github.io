@@ -894,6 +894,10 @@ html.menu-open {
   outline-offset: -3px;
 }
 
+.work-tab[aria-selected="true"]:focus-visible {
+  outline-color: var(--on-accent);
+}
+
 .work-tab-name {
   font-family: var(--font-display);
   font-size: clamp(1.45rem, 2.25vw, 2rem);
