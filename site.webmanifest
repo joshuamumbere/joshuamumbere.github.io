@@ -1,0 +1,21 @@
+{
+  "name": "Joshua Mumbere - Full-Stack Software Engineer",
+  "short_name": "Joshua Mumbere",
+  "description": "Portfolio of Joshua Mumbere, full-stack software engineer in Kampala, Uganda.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#F3F1EA",
+  "theme_color": "#F4C430",
+  "icons": [
+    {
+      "src": "/assets/img/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "/assets/img/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}
