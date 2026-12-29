@@ -1497,7 +1497,7 @@ html.menu-open {
   }
 
   .js .hero-visual img {
-    animation: hero-clip 1.1s var(--ease) 0.2s backwards;
+    animation: hero-settle 1s var(--ease) 0.16s backwards;
   }
 
   .js [data-reveal] {
@@ -1524,14 +1524,12 @@ html.menu-open {
   }
 }
 
-@keyframes hero-clip {
+@keyframes hero-settle {
   from {
-    clip-path: inset(0 0 100% 0 round var(--radius));
-    opacity: 0.4;
-    transform: translateY(14px) scale(1.02);
+    opacity: 0.82;
+    transform: translateY(16px) scale(1.025);
   }
   to {
-    clip-path: inset(0 0 0 0 round var(--radius));
     opacity: 1;
     transform: translateY(0) scale(1);
   }
