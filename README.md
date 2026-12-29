@@ -14,6 +14,7 @@ Personal portfolio for Joshua Mumbere, full-stack software engineer in Kampala, 
 │   ├── fonts/              Self-hosted WOFF2 files
 │   ├── icons.svg           SVG sprite (Phosphor UI icons, Simple Icons tech marks)
 │   └── img/                WebP photography, favicons, social card
+├── site.webmanifest        Name, theme colors, and app icons
 ├── robots.txt
 ├── sitemap.xml
 ├── CNAME                   Custom domain: joshuamumbere.me
@@ -33,7 +34,7 @@ Then open <http://127.0.0.1:4173/>. Opening `index.html` directly from disk will
 ## How it works
 
 - **Themes.** `:root` holds the light palette and `[data-theme="dark"]` holds the dark palette. An inline script in `<head>` reads the saved `theme` key from `localStorage` before first paint, falling back to `prefers-color-scheme`. The header toggle writes the choice back.
-- **Work tabs.** A WAI-ARIA tablist with roving `tabindex`. Clicking, arrow keys, Home, and End switch panels. Below 940px the tabs become a horizontal scroll strip. Hidden preview images are warmed up after page load so switching is instant.
+- **Work tabs.** A WAI-ARIA tablist with roving `tabindex`. Clicking, arrow keys, Home, and End switch panels. Below 940px the tabs become a horizontal scroll strip. All five preview images load with the page so switching panels never shows an empty frame.
 - **Navigation.** The header border appears via an IntersectionObserver on a sentinel at the top of the page. The active nav link is tracked with an IntersectionObserver over the section anchors. No scroll listeners are used.
 - **Mobile menu.** A native `<dialog>` with links, social profiles, and the email CTA. Escape, the close button, and tapping a link dismiss it, and focus returns to the menu button.
 - **Motion.** One short entrance sequence in the hero, staggered scroll reveals for sections, and a crossfade on tab panels. All of it is disabled or shortened under `prefers-reduced-motion: reduce`. Content stays visible when JavaScript is unavailable.
